@@ -154,7 +154,7 @@ are not part of the lint target.
 The `Code Scanning / Security` job uses free GitHub and Python ecosystem security tooling:
 
 - **CodeQL** for semantic Python security analysis.
-- **Bandit** for Python security linting, with SARIF upload into GitHub code scanning.
+- **Bandit** for Python security linting with a supported text output format.
 - **pip-audit** for known vulnerabilities in declared Python runtime dependencies when
   `requirements.txt` contains real dependency entries. This project currently has no runtime
   third-party dependencies, so the workflow prints a skip message for that step.
